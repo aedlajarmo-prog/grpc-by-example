@@ -18,5 +18,7 @@ spec:
       - name: echo-client
         image: saturnism/echo-client-simple
         env:
-        - name: ECHO_SERVICE_TARGET
-          value: echo-server:8080
+        - name: ECHO_SERVICE_HOST
+          value: echo-server
+        - name: ECHO_SERVICE_PORT
+          value: "8080"

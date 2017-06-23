@@ -23,5 +23,5 @@ import org.springframework.stereotype.Repository;
  * Created by rayt on 6/20/17.
  */
 @Repository
-public interface GuestbookRepository extends PagingAndSortingRepository<GuestbookEntry, Long> {
+public interface GuestbookRepository extends PagingAndSortingRepository<GuestbookEntryDomain, Long> {
 }

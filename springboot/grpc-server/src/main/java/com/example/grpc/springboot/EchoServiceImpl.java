@@ -24,7 +24,7 @@ import org.springframework.boot.autoconfigure.grpc.server.GrpcService;
 /**
  * Created by rayt on 5/18/16.
  */
-@GrpcService(EchoServiceGrpc.class)
+@GrpcService
 public class EchoServiceImpl extends EchoServiceGrpc.EchoServiceImplBase {
   @Override
   public void echo(EchoOuterClass.Echo request, StreamObserver<EchoOuterClass.Echo> responseObserver) {
